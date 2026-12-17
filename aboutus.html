@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | JACIT Solutions Pvt Ltd</title>
+
+<link rel="icon" type="image/png" href="images/Favicon.png">
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+/* NAVBAR */
+header{
+    background:#0b1120;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h2{
+    color:#00c3ff;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00c3ff;
+}
+
+/* HERO */
+.about-hero{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(135deg,#00c3ff,#0072ff);
+}
+
+.about-hero h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.about-hero p{
+    font-size:18px;
+    max-width:800px;
+    margin:auto;
+}
+
+/* SECTIONS */
+.section{
+    padding:60px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#00c3ff;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    transition:0.4s;
+    border:1px solid #00c3ff33;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px #00c3ff55;
+}
+
+/* CTA */
+.cta{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#0072ff,#00c3ff);
+}
+
+.cta h2{
+    margin-bottom:20px;
+}
+
+.cta a{
+    background:white;
+    color:#0072ff;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.cta a:hover{
+    background:#0f172a;
+    color:white;
+}
+
+/* FOOTER */
+footer{
+    background:#0b1120;
+    text-align:center;
+    padding:20px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>JACIT Solutions</h2>
+    <nav>
+        <a href="index.php">Home</a>
+        <a href="about-us.html">About</a>
+        <a href="contactus.php">Contact</a>
+    </nav>
+</header>
+
+<section class="about-hero">
+    <h1>About JACIT Solutions Pvt Ltd</h1>
+    <p>
+        We are a leading IT Training Institute focused on Cyber Security, Networking, Cloud Computing, 
+        Ethical Hacking and Professional IT Certifications. 
+        Our mission is to transform students into skilled IT professionals.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Who We Are</h2>
+    <p style="text-align:center; max-width:900px; margin:auto;">
+        JACIT Solutions Pvt Ltd provides industry-oriented IT training programs with real-time labs, 
+        practical exposure and placement assistance. 
+        Inspired by top industry training standards, we focus on hands-on learning, 
+        practical implementation and real-world scenario training.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Our Mission & Vision</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>🎯 Our Mission</h3>
+            <p>
+                To provide high-quality IT education with practical knowledge, 
+                real lab experience and industry-ready skills.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Our Vision</h3>
+            <p>
+                To become one of the most trusted IT training institutes in India 
+                by delivering excellence in Cyber Security and Networking education.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Why Choose Us?</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>💻 100% Practical Training</h3>
+            <p>Real-time labs with routers, firewalls, servers and cloud environments.</p>
+        </div>
+
+        <div class="card">
+            <h3>🛡 Cyber Security Focus</h3>
+            <p>Advanced ethical hacking and cyber defense training programs.</p>
+        </div>
+
+        <div class="card">
+            <h3>📈 Placement Support</h3>
+            <p>Resume building, interview preparation and placement guidance.</p>
+        </div>
+
+        <div class="card">
+            <h3>👨‍🏫 Expert Trainers</h3>
+            <p>Industry-certified trainers with real-world experience.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Ready to Start Your IT Career?</h2>
+    <a href="contactus.php">Join Now</a>
+</section>
+
+<footer>
+    © 2026 JACIT Solutions Pvt Ltd | All Rights Reserved
+</footer>
+
+</body>
+</html>
